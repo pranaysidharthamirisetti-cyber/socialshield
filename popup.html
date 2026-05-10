@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialGuard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <div class="logo">
+        <div class="logo-icon">🛡</div>
+        <div class="logo-text">
+          <span class="logo-name">SocialGuard</span>
+          <span class="logo-tagline">Anti-Phishing Shield</span>
+        </div>
+      </div>
+      <button class="toggle-btn" id="toggleBtn" title="Enable/Disable protection">
+        <span class="toggle-track">
+          <span class="toggle-thumb"></span>
+        </span>
+      </button>
+    </header>
+
+    <div class="status-banner" id="statusBanner">
+      <div class="status-dot" id="statusDot"></div>
+      <span id="statusText">Protection Active</span>
+    </div>
+
+    <div class="platform-row">
+      <div class="platform-chip">
+        <span class="platform-icon">📸</span>
+        <span>Instagram</span>
+      </div>
+      <div class="platform-chip">
+        <span class="platform-icon">👤</span>
+        <span>Facebook</span>
+      </div>
+      <div class="platform-chip">
+        <span class="platform-icon">👻</span>
+        <span>Snapchat</span>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card stat-blocked">
+        <div class="stat-number" id="statBlocked">0</div>
+        <div class="stat-label">Blocked</div>
+      </div>
+      <div class="stat-card stat-warned">
+        <div class="stat-number" id="statWarned">0</div>
+        <div class="stat-label">Warned</div>
+      </div>
+      <div class="stat-card stat-scanned">
+        <div class="stat-number" id="statScanned">0</div>
+        <div class="stat-label">Scanned</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">
+        <span class="section-title">Trusted Sites</span>
+        <button class="clear-btn" id="clearAllowlistBtn">Clear all</button>
+      </div>
+      <div class="allowlist-container" id="allowlistContainer">
+        <div class="empty-state">No trusted sites added yet</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Detection Rules Active</div>
+      <div class="rules-list">
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Phishing & fake login pages</span>
+        </div>
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Shortened & redirect URLs</span>
+        </div>
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Urgency language patterns</span>
+        </div>
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Password & OTP requests</span>
+        </div>
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Support impersonation</span>
+        </div>
+        <div class="rule-item">
+          <span class="rule-dot"></span>
+          <span>Typosquatted domains</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      SocialGuard v1.0 — <a href="https://github.com" target="_blank">Open Source</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
